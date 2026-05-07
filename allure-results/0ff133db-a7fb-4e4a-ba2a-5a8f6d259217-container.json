@@ -1,0 +1,1 @@
+{"uuid":"0ff133db-a7fb-4e4a-ba2a-5a8f6d259217","name":"New user registration error check when password is smaller than minimal constraint","children":["ef19dd35-8226-48fd-b419-00becf5a98b6"],"befores":[],"afters":[],"start":1778076465293,"stop":1778076500051}
